@@ -1,0 +1,66 @@
+/* RESET */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: "Lato", sans-serif;
+  background: #f9f9f7;
+  color: #222;
+  padding-top: 80px;
+}
+
+header {
+  position: fixed;
+  top:0; left:0; right:0;
+  background: rgba(255,255,255,0.95);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 50px;
+  z-index:1000;
+  transition: background 0.3s;
+}
+
+header.scrolled { background: rgba(212,175,55,0.95); }
+
+header .logo { font-family:"Playfair Display", serif; font-size:1.8em; color:#d4af37; }
+
+header nav ul { list-style:none; display:flex; gap:30px; }
+header nav ul li a { text-decoration:none; color:#222; font-weight:600; }
+header #themeToggle { font-size:1.5em; background:none; border:none; cursor:pointer; color:#d4af37; }
+
+.hero {
+  height:90vh; display:flex; align-items:center; justify-content:center; text-align:center; background:url('https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  color:#fff;
+}
+
+.hero h1 { font-size:3em; font-family:"Playfair Display", serif; margin-bottom:20px; }
+.hero p { font-size:1.2em; margin-bottom:30px; }
+.cta-btn { padding:12px 30px; background:#d4af37; border:none; border-radius:5px; cursor:pointer; color:#fff; font-size:1em; font-weight:bold; }
+
+.about, .menu, .reservation { padding:80px 20px; text-align:center; }
+.about-img { width:300px; border-radius:10px; margin-bottom:20px; }
+.menu-items { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; }
+.dish { width:250px; text-align:center; }
+.dish img { width:100%; border-radius:10px; }
+
+.reservation input { width:100%; padding:12px; margin:10px 0; border-radius:5px; border:1px solid #ccc; }
+.reservation .cta-btn { margin-top:10px; }
+
+footer { background:#222; color:#fff; padding:40px 20px; text-align:center; }
+
+body.dark { background:#121212; color:#eee; }
+body.dark header { background: rgba(15,15,15,0.95); }
+body.dark .cta-btn { background:#d4af37; color:#222; }
+
+.map {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff;
+  }
+  
+  .map h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.3em;
+    margin-bottom: 20px;
+  }
+  
